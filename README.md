@@ -110,8 +110,8 @@
 
 ## <img src="assets/icons/phone.svg" width="26" alt=""> Kebutuhan
 
-| | |
-|---|---|
-| **Sistem** | Android 8.0 (Oreo) atau lebih baru |
-| **Internet** | Hanya untuk mode AI; mode kamus bekerja offline |
-| **API key** | Opsional, API key Gemini dari Google AI Studio |
+<table>
+  <tr><td><b>Sistem</b></td><td>Android 8.0 (Oreo) atau lebih baru</td></tr>
+  <tr><td><b>Internet</b></td><td>Hanya untuk mode AI; mode kamus bekerja offline</td></tr>
+  <tr><td><b>API key</b></td><td>Opsional, API key Gemini dari Google AI Studio</td></tr>
+</table>
