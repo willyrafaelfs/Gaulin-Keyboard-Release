@@ -17,9 +17,11 @@ Unduh APK terbaru di halaman **[Releases](https://github.com/willyrafaelfs/Gauli
 
 ## Screenshot
 
-| Gaya Jaksel | Gaya Wibu | Pengaturan | Angka & simbol |
-|:---:|:---:|:---:|:---:|
-| <img src="screenshots/jaksel.png" width="200" alt="Pratinjau terjemahan Jaksel di atas keyboard"> | <img src="screenshots/wibu.png" width="200" alt="Pratinjau terjemahan Wibu di atas keyboard"> | <img src="screenshots/pengaturan.png" width="200" alt="Layar pengaturan Gaulin Keyboard"> | <img src="screenshots/simbol.png" width="200" alt="Layar angka dan simbol"> |
+| Gaya Jaksel | Gaya Wibu | Mengetik |
+|:---:|:---:|:---:|
+| <img src="screenshots/jaksel.png" width="240" alt="Pratinjau terjemahan Jaksel oleh AI di atas keyboard"> | <img src="screenshots/wibu.png" width="240" alt="Pratinjau terjemahan Wibu oleh AI di atas keyboard"> | <img src="screenshots/mengetik.png" width="240" alt="Mengetik dengan popup huruf di atas jari"> |
+| **Pilih model Gemini** | **Pengaturan** | **Angka & simbol** |
+| <img src="screenshots/model.png" width="240" alt="Daftar model Gemini yang bisa dipilih"> | <img src="screenshots/pengaturan.png" width="240" alt="Layar pengaturan Gaulin Keyboard"> | <img src="screenshots/simbol.png" width="240" alt="Layar angka dan simbol"> |
 
 ## Fitur
 
