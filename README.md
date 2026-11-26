@@ -23,10 +23,12 @@ Unduh APK terbaru di halaman **[Releases](https://github.com/willyrafaelfs/Gauli
 
 ## Fitur
 
-- ⌨️ **Keyboard lengkap untuk sehari-hari**: huruf, angka & simbol, shift/caps lock, kapital otomatis di awal kalimat, dan hapus berulang saat ditahan.
+- ⌨️ **Keyboard lengkap untuk sehari-hari**: tata letak QWERTY standar, huruf, angka & simbol, shift/caps lock, kapital otomatis di awal kalimat, dan hapus berulang saat ditahan.
+- 👆 **Nyaman diketik cepat**: huruf masuk begitu jari menyentuh tombol, muncul popup huruf di atas jari, dan efek tekan instan.
 - ✨ **Ubah dalam satu ketukan**: pilih **Jaksel** atau **Wibu**, lalu tekan **Ubah**. Yang diubah adalah teks yang dipilih, atau seluruh isi kolom kalau tidak ada yang dipilih.
 - 👀 **Pratinjau dulu**: hasil tampil di atas keyboard dan baru menggantikan teks setelah kamu tekan **Pakai**.
 - 🤖 **AI + kamus offline**: dengan API key Gemini, kalimat ditulis ulang oleh AI sehingga terdengar natural. Tanpa key atau tanpa internet, keyboard tetap jalan memakai kamus offline. Badge **AI ✨** / **Kamus 📖** menunjukkan sumber hasilnya.
+- 🎛️ **Pilih model Gemini sendiri**: daftar model diambil langsung dari akun Gemini-mu, dan badge AI menunjukkan model yang dipakai.
 - 🔐 **Privasi terjaga**: API key disimpan terenkripsi hanya di HP. Kolom password tidak bisa diterjemahkan, dan teks hanya dikirim ke AI saat kamu menekan **Ubah**.
 - 🌗 **Tema terang & gelap** mengikuti pengaturan HP.
 
@@ -35,7 +37,7 @@ Unduh APK terbaru di halaman **[Releases](https://github.com/willyrafaelfs/Gauli
 1. Unduh file `.apk` dari [Releases](https://github.com/willyrafaelfs/Gaulin-Keyboard-Release/releases/latest), lalu buka untuk memasang. Izinkan "instal dari sumber tidak dikenal" kalau diminta.
 2. Buka app **Gaulin Keyboard**, ketuk **Buka pengaturan keyboard**, lalu nyalakan **Gaulin (Jaksel/Wibu)**.
 3. Ketuk **Pilih keyboard**, lalu pilih **Gaulin**.
-4. *(Opsional)* Buat API key gratis di [Google AI Studio](https://aistudio.google.com/apikey), tempel di app, lalu tekan **Simpan**.
+4. *(Opsional)* Buat API key gratis di [Google AI Studio](https://aistudio.google.com/apikey), tempel di app, tekan **Simpan**, lalu pilih model di daftar **Model Gemini**.
 5. Buka aplikasi chat apa saja, ketik kalimat baku, pilih gayanya, tekan **Ubah ✨**, lalu **Pakai**.
 
 Butuh Android 8.0 ke atas.
